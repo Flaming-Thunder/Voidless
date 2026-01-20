@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "voidless",
+	"version": "${version}",
+	"name": "Voidless",
+	"description": "Mod for Voidless Realms",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/voidless/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"fire.flaming.voidless.Voidless"
+		],
+		"fabric-datagen": [
+			"fire.flaming.voidless.VoidlessDataGenerator"
+		],
+		"client": [
+			"fire.flaming.voidless.VoidlessClient"
+		]
+	},
+	"mixins": [
+		"voidless.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
